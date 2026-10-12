@@ -1,24 +1,5 @@
 {
   "entities": {
-    "note-boxes-vertical": {
-      "type": "etc",
-      "text": "Коробки хранить вертикально",
-      "tags": [],
-      "links": [],
-      "sections": []
-    },
-    "note-zapper-battery": {
-      "type": "etc",
-      "text": "Проверить батарейки в Zapper",
-      "tags": [
-        {
-          "text": "todo",
-          "tone": "warn"
-        }
-      ],
-      "links": [],
-      "sections": []
-    },
     "super-gameboy": {
       "type": "accessory",
       "text": "Super Game Boy",
@@ -36,7 +17,7 @@
     "dualshock": {
       "type": "gamepad",
       "text": "DualShock",
-      "icon": "assets/dualshock.png",
+      "icon": "assets/sony/dualshock.png",
       "comment": "Аналоговые стики без дрейфа.",
       "tags": [
         {
@@ -84,7 +65,8 @@
       "text": "Dreamcast Controller",
       "tags": [],
       "links": [],
-      "sections": []
+      "sections": [],
+      "icon": "assets/sega/dc-controller.png"
     },
     "zapper-gray": {
       "type": "accessory",
@@ -401,7 +383,7 @@
     "8bitdo-n30-gamepad": {
       "type": "gamepad",
       "text": "8BitDo N30 NES 2.4Ghz",
-      "icon": "assets/nintendo/8bitdon30.png",
+      "icon": "assets/nintendo/8bitdo-n30.png",
       "comment": "Micro-USB ×2, Type-C ×2",
       "tags": [
         {
@@ -1373,7 +1355,7 @@
       "icon": "assets/nec/interface-unit.png"
     },
     "8bitdo-pce-gamepad": {
-      "title": "8BitDo PCE 2.4Ghz",
+      "title": "",
       "desc": "",
       "tags": [
         {
@@ -1392,8 +1374,8 @@
       "links": [],
       "sections": [],
       "type": "gamepad",
-      "text": "",
-      "icon": "assets/nintendo/8bitdopce.png",
+      "text": "8BitDo PCE 2.4Ghz",
+      "icon": "assets/nintendo/8bitdo-pce.png",
       "emoji": "📦"
     },
     "polymega-rc04-turbo": {
@@ -1533,8 +1515,7 @@
         {
           "title": "Notes",
           "items": [
-            "note-boxes-vertical",
-            "note-zapper-battery"
+            "note-box-fc"
           ]
         }
       ],
@@ -1547,25 +1528,24 @@
       "icon": "assets/etc/box.png",
       "emoji": "📦",
       "title": "Box — PlayStation",
-      "desc": "15-я секция в стелаже",
+      "desc": "19-я секция в стелаже",
       "sections": [
         {
           "title": "Сontents",
           "items": [
             "console-playstation",
-            "dualshock",
-            "memory-card",
-            ""
+            "8bitmods-memcard-pro",
+            "brook-wingman-ps"
           ]
         }
       ],
       "tags": [],
       "links": [],
-      "shelf": 15
+      "shelf": 19
     },
     "box-sms": {
       "title": "Box — Sega Master System",
-      "desc": "13-я секция в стелаже",
+      "desc": "15-я секция в стелаже",
       "tags": [],
       "links": [],
       "sections": [
@@ -1573,12 +1553,13 @@
           "title": "Сontents",
           "items": [
             "console-master-system",
+            "krikzz-master-everdrive-x7",
             "sms-control-pad-joystick"
           ]
         }
       ],
       "type": "box",
-      "shelf": 13,
+      "shelf": 15,
       "emoji": "📦",
       "icon": "assets/etc/box.png"
     },
@@ -1645,7 +1626,7 @@
     },
     "box-gen": {
       "title": "Box — Sega Genesis",
-      "desc": "12-я секция в стелаже",
+      "desc": "11-я секция в стелаже",
       "tags": [],
       "links": [],
       "sections": [
@@ -1653,13 +1634,14 @@
           "title": "Сontents",
           "items": [
             "console-genesis",
+            "cable-scart-rgb-din8-stereo",
             "krikzz-mega-everdrive-pro",
             "8bitdo-m30-gamepad"
           ]
         }
       ],
       "type": "box",
-      "shelf": 12,
+      "shelf": 11,
       "emoji": "📦",
       "icon": "assets/etc/box.png"
     },
@@ -2240,18 +2222,221 @@
       "type": "accessory",
       "text": "Nintendo Game Boy Player",
       "emoji": "📦",
-      "icon": "assets/nintendo/keyboard.png"
+      "icon": "assets/nintendo/gameboy-player.png"
+    },
+    "box-dc": {
+      "title": "Box — Dreamcast",
+      "desc": "22-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Сontents",
+          "items": [
+            "console-dreamcast"
+          ]
+        }
+      ],
+      "type": "box",
+      "emoji": "📦",
+      "url": "",
+      "icon": "assets/etc/box.png",
+      "shelf": 22
+    },
+    "box-gc": {
+      "title": "Box — Game Cube",
+      "desc": "24-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Сontents",
+          "items": [
+            "console-gamecube",
+            "8bitmods-memcard-pro-gc",
+            "bitfunx-gcmce"
+          ]
+        }
+      ],
+      "type": "box",
+      "shelf": 24,
+      "emoji": "📦",
+      "icon": "assets/etc/box.png"
+    },
+    "box-pce": {
+      "title": "Box — PC-Engine",
+      "desc": "14-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Сontents",
+          "items": [
+            "console-pc-engine",
+            "pce-usb2pce-controller-adapter",
+            "8bitdo-pce-gamepad",
+            "krikzz-edfx"
+          ]
+        }
+      ],
+      "type": "box",
+      "shelf": 14,
+      "emoji": "📦",
+      "icon": "assets/etc/box.png"
+    },
+    "box-ps2": {
+      "title": "Box — PlayStation 2",
+      "desc": "23-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Сontents",
+          "items": [
+            "console-playstation-2",
+            "bitfunx-psxmemcard-gen2"
+          ]
+        }
+      ],
+      "type": "box",
+      "shelf": 23,
+      "text": "",
+      "emoji": "📦",
+      "icon": "assets/etc/box.png"
+    },
+    "box-sat": {
+      "title": "Box — Saturn",
+      "desc": "18-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Сontents",
+          "items": [
+            "console-saturn",
+            "8bitdo-m30-bt-gamepad"
+          ]
+        }
+      ],
+      "type": "box",
+      "shelf": 18,
+      "emoji": "📦",
+      "icon": "assets/etc/box.png"
+    },
+    "box-sfc": {
+      "title": "Box — Super Famicom",
+      "desc": "12-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Сontents",
+          "items": [
+            "console-super-famicom",
+            "sd2snes",
+            "8bitdo-sn30-gamepad",
+            "brook-wingman-snes"
+          ]
+        }
+      ],
+      "type": "box",
+      "shelf": 12,
+      "emoji": "📦",
+      "icon": "assets/etc/box.png"
+    },
+    "note-box-fc": {
+      "type": "etc",
+      "text": "Нужен разделитель в бокс",
+      "tags": [],
+      "links": [],
+      "sections": []
+    },
+    "8bitdo-sn30-gamepad": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "wireless",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "gamepad",
+      "emoji": "📦",
+      "icon": "assets/nintendo/8bitdo-sn30.png",
+      "comment": "Micro-USB ×2",
+      "text": "8BitDo SN30 2.4Ghz"
+    },
+    "8bitdo-m30-bt-gamepad": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "wireless",
+          "tone": "good"
+        },
+        {
+          "text": "6-buttons",
+          "tone": "good"
+        },
+        {
+          "text": "bluetooth",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "gamepad",
+      "text": "8BitDo M30 MD Bluetooth",
+      "emoji": "📦",
+      "icon": "assets/sega/8bitdo-m30.png"
+    },
+    "krikzz-edfx": {
+      "title": "Krikzz EDFX",
+      "desc": "",
+      "tags": [
+        {
+          "text": "pce-expansion",
+          "tone": "good"
+        },
+        {
+          "text": "md2-video-cables",
+          "tone": "neutral"
+        },
+        {
+          "text": "cd-stereo-support",
+          "tone": "good"
+        }
+      ],
+      "links": [
+        {
+          "text": "Сайт EDFX",
+          "url": "https://krikzz.com/our-products/cartridges/edfx.html",
+          "comment": "Информация о модуле"
+        }
+      ],
+      "sections": [],
+      "type": "accessory",
+      "emoji": "📦",
+      "icon": "assets/krikzz/edfx.png"
     }
   },
   "sections": [
     {
       "title": "Боксы",
       "items": [
-        "box-n64",
-        "box-ps1",
-        "box-fc",
+        "box-gen",
+        "box-sfc",
+        "box-pce",
         "box-sms",
-        "box-gen"
+        "box-fc",
+        "box-sat",
+        "box-ps1",
+        "box-n64",
+        "box-dc",
+        "box-ps2",
+        "box-gc"
       ]
     },
     {
