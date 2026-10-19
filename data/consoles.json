@@ -28,18 +28,6 @@
       "links": [],
       "sections": []
     },
-    "memory-card": {
-      "type": "accessory",
-      "text": "Memory Card",
-      "tags": [
-        {
-          "text": "1mb-memory",
-          "tone": "neutral"
-        }
-      ],
-      "links": [],
-      "sections": []
-    },
     "multitap": {
       "type": "accessory",
       "text": "MultiTap",
@@ -122,8 +110,7 @@
           "title": "Hardware",
           "items": [
             "console-playstation",
-            "dualshock",
-            "memory-card"
+            "dualshock"
           ]
         },
         {
@@ -138,7 +125,8 @@
         }
       ],
       "tags": [],
-      "links": []
+      "links": [],
+      "comment": ""
     },
     "avfc": {
       "type": "etc",
@@ -215,7 +203,8 @@
         {
           "title": "Hardware",
           "items": [
-            "console-genesis"
+            "console-genesis",
+            "console-genesis-2"
           ]
         },
         {
@@ -285,7 +274,7 @@
     },
     "console-genesis": {
       "title": "",
-      "desc": "",
+      "desc": "Подходит блок питания только 9v 2a.\nПолярность - плюс снаружи, минус внутри (⊕—(o—⊖)",
       "tags": [
         {
           "text": "original",
@@ -1431,6 +1420,10 @@
       "text": "Cable - Nintendo Multiout Scart RGB CSync",
       "tags": [
         {
+          "text": "shielded-cable",
+          "tone": "good"
+        },
+        {
           "text": "convert-composite-csync",
           "tone": "good"
         }
@@ -1448,14 +1441,19 @@
         }
       ],
       "icon": "assets/nintendo/cable-multiout.png",
-      "desc": "Подходит для Nintendo Famicom, Super Famicom, Nintendo 64, Game Cube",
+      "desc": "",
       "emoji": "🔗",
-      "comment": ""
+      "comment": "Подходит для Nintendo Famicom, Super Famicom, Nintendo 64, Game Cube"
     },
     "cable-scart-rgb-din8-stereo": {
       "title": "",
-      "desc": "Подходит для Sega Master System Genesis",
-      "tags": [],
+      "desc": "",
+      "tags": [
+        {
+          "text": "shielded-cable",
+          "tone": "good"
+        }
+      ],
       "links": [],
       "sections": [
         {
@@ -1468,9 +1466,10 @@
       ],
       "type": "cable",
       "emoji": "🔗",
-      "icon": "assets/nintendo/cable-din8.png",
+      "icon": "assets/sega/cable-din8.png",
       "text": "Cable - Sega DIN8 Scart RGB + Stereo 3.5 Jack",
-      "cover": true
+      "cover": true,
+      "comment": "Подходит для Sega Master System, Genesis"
     },
     "box-n64": {
       "title": "Box — Nintendo 64",
@@ -1553,6 +1552,7 @@
           "title": "Сontents",
           "items": [
             "console-master-system",
+            "cable-scart-rgb-din8-stereo",
             "krikzz-master-everdrive-x7",
             "sms-control-pad-joystick"
           ]
@@ -1634,7 +1634,8 @@
           "title": "Сontents",
           "items": [
             "console-genesis",
-            "cable-scart-rgb-din8-stereo",
+            "console-genesis-2",
+            "cable-scart-rgb-din9",
             "krikzz-mega-everdrive-pro",
             "8bitdo-m30-gamepad"
           ]
@@ -1951,7 +1952,7 @@
       "type": "console",
       "text": "Nintendo Game Cube",
       "emoji": "🎮",
-      "icon": "assets/nintendo/gamecube.png",
+      "icon": "assets/nintendo/game-cube.png",
       "comment": "PAL"
     },
     "console-wii": {
@@ -2098,11 +2099,11 @@
       "tags": [
         {
           "text": "original",
-          "tone": "neutral"
+          "tone": "good"
         },
         {
           "text": "custom-firmware",
-          "tone": "neutral"
+          "tone": "good"
         },
         {
           "text": "no-support-online",
@@ -2314,6 +2315,7 @@
           "title": "Сontents",
           "items": [
             "console-saturn",
+            "cable-scart-rgb-saturn",
             "8bitdo-m30-bt-gamepad"
           ]
         }
@@ -2420,25 +2422,166 @@
       "type": "accessory",
       "emoji": "📦",
       "icon": "assets/krikzz/edfx.png"
+    },
+    "cable-scart-rgb-saturn": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "shielded-cable",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "cable",
+      "text": "Cable - Sega Saturn Scart RGB",
+      "emoji": "🔗",
+      "icon": "assets/sega/cable-saturn.png",
+      "comment": "Подходит для Sega Saturn"
+    },
+    "cable-scart-rgb-din9": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "shielded-cable",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "cable",
+      "text": "Cable - Sega DIN9 Scart RGB",
+      "comment": "Подходит для Genesis 2"
+    },
+    "console-genesis-2": {
+      "title": "",
+      "desc": "Подходит блок питания только 9v 2a.\nПолярность - минус снаружи, плюс внутри (⊖—(o—⊕).\nСейчас используется Robiton.",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "rgb-built-in",
+          "tone": "good"
+        },
+        {
+          "text": "sound-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Sega Genesis 2",
+      "icon": "assets/sega/genesis-2.png",
+      "emoji": "🎮",
+      "comment": "NTSC Model 1631"
+    },
+    "console-game-boy-pocket": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "ips-display-mod",
+          "tone": "good"
+        },
+        {
+          "text": "li-ion-battary-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Nintendo Game Boy Pocket",
+      "icon": "assets/nintendo/game-boy-pocket.png",
+      "emoji": "🕹️",
+      "comment": "USA Silver"
+    },
+    "gbp": {
+      "title": "Nintendo Game Boy Pocket",
+      "desc": "8-bit, 4-gen, USA, 1996",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Hardware",
+          "items": [
+            "console-game-boy-pocket"
+          ]
+        }
+      ],
+      "type": "etc",
+      "text": "",
+      "icon": "assets/nintendo/game-boy-pocket.png",
+      "emoji": "🕹️"
+    },
+    "gbc": {
+      "title": "Nintendo Game Boy Color",
+      "desc": "8-bit, 4-gen, USA, 1998",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Hardware",
+          "items": [
+            "console-game-boy-color"
+          ]
+        }
+      ],
+      "type": "etc",
+      "emoji": "🕹️",
+      "icon": "assets/nintendo/game-boy-color.png"
+    },
+    "console-game-boy-color": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "ips-display-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Nintendo Game Boy Color",
+      "emoji": "🕹️",
+      "icon": "assets/nintendo/game-boy-color.png",
+      "comment": "USA Gray"
+    },
+    "box-portable": {
+      "title": "Box — Portable Consoles",
+      "desc": "21-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Сontents",
+          "items": [
+            "console-game-boy-pocket",
+            "console-game-boy-color"
+          ]
+        }
+      ],
+      "type": "box",
+      "shelf": 21,
+      "emoji": "📦",
+      "icon": "assets/etc/box.png"
     }
   },
   "sections": [
-    {
-      "title": "Боксы",
-      "items": [
-        "box-gen",
-        "box-sfc",
-        "box-pce",
-        "box-sms",
-        "box-fc",
-        "box-sat",
-        "box-ps1",
-        "box-n64",
-        "box-dc",
-        "box-ps2",
-        "box-gc"
-      ]
-    },
     {
       "title": "Консоли",
       "items": [
@@ -2462,6 +2605,30 @@
         "xsx",
         "ps5",
         "sw2"
+      ]
+    },
+    {
+      "title": "Портативные",
+      "items": [
+        "gbp",
+        "gbc"
+      ]
+    },
+    {
+      "title": "Боксы",
+      "items": [
+        "box-gen",
+        "box-sfc",
+        "box-pce",
+        "box-sms",
+        "box-fc",
+        "box-sat",
+        "box-ps1",
+        "box-n64",
+        "box-portable",
+        "box-dc",
+        "box-ps2",
+        "box-gc"
       ]
     }
   ]

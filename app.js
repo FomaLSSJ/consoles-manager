@@ -40,7 +40,7 @@ function getRoute() {
   return hash || null;
 }
 
-function buildIcon(icon, emoji, cover, sizeClass) {
+function buildIcon(icon, emoji, cover, sizeClass, linkId = null) {
   const el = document.createElement('div');
   el.className = sizeClass + (cover ? ' cover' : '');
 
@@ -56,6 +56,18 @@ function buildIcon(icon, emoji, cover, sizeClass) {
     el.appendChild(img);
   } else {
     el.textContent = emoji || '📦';
+  }
+
+  // Если передан ID — делаем иконку кликабельной ссылкой
+  if (linkId) {
+    const a = document.createElement('a');
+    a.href = `#/${linkId}`;
+    a.style.textDecoration = 'none';
+    // Предотвращаем всплытие клика, чтобы не сработал родительский обработчик
+    a.addEventListener('click', (e) => e.stopPropagation());
+    
+    a.appendChild(el);
+    return a;
   }
 
   return el;
@@ -81,6 +93,16 @@ async function loadData() {
     console.error('Не удалось загрузить данные:', err);
     app.innerHTML = `<div class="loading">Не удалось загрузить данные.<br>${esc(err.message)}</div>`;
   }
+
+  if (!history.state) {
+    history.replaceState({ app: true, depth: 0 }, '');
+  }
+
+  // Отслеживаем глубину при каждом изменении хэша
+  window.addEventListener('hashchange', () => {
+    const prev = history.state || { depth: 0 };
+    history.replaceState({ app: true, depth: prev.depth + 1 }, '');
+  });
 }
 
 /* ============================================================
@@ -232,7 +254,7 @@ function renderDetail(item) {
       bodyWrap.className = 'detail-item-body';
 
       if (entry.icon) {
-        el.appendChild(buildIcon(entry.icon, entry.emoji, entry.cover, 'icon'));
+        el.appendChild(buildIcon(entry.icon, entry.emoji, entry.cover, 'icon', id));
       }
 
       // Заголовок
@@ -381,7 +403,13 @@ toTopBtn.addEventListener('click', () => {
    ============================================================ */
 
 window.addEventListener('hashchange', render);
-backBtn.addEventListener('click', () => { location.hash = ''; });
+backBtn.addEventListener('click', () => {
+  if (history.state && history.state.depth > 0) {
+    history.back();
+  } else {
+    location.hash = '';
+  }
+});
 
 /* ============================================================
    Старт

@@ -44,6 +44,7 @@ header {
   backdrop-filter: saturate(180%) blur(20px);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
   border-bottom: 1px solid var(--border);
+  justify-content: flex-start;
 }
 
 .back-btn {
@@ -71,6 +72,36 @@ h1 {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.header-logo {
+  margin-left: auto; /* прижимает к правому краю */
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-dim);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  padding: 4px 8px;
+  border-radius: 8px;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.header-logo:hover {
+  color: var(--text);
+  background: var(--card);
+}
+
+.header-logo:active {
+  background: var(--card-hover);
+  transform: scale(0.97);
+}
+
+/* На мобильных (узкий экран) можно чуть уменьшить шрифт */
+@media (max-width: 400px) {
+  .header-logo {
+    font-size: 12px;
+    padding: 4px 6px;
+  }
 }
 
 /* ---------- Main / view ---------- */
