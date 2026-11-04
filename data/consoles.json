@@ -2223,7 +2223,8 @@
       "type": "accessory",
       "text": "Nintendo Game Boy Player",
       "emoji": "📦",
-      "icon": "assets/nintendo/gameboy-player.png"
+      "icon": "assets/nintendo/gameboy-player.png",
+      "comment": "PAL, Black"
     },
     "box-dc": {
       "title": "Box — Dreamcast",
@@ -2503,7 +2504,7 @@
       "text": "Nintendo Game Boy Pocket",
       "icon": "assets/nintendo/game-boy-pocket.png",
       "emoji": "🕹️",
-      "comment": "USA Silver"
+      "comment": "USA, Silver"
     },
     "gbp": {
       "title": "Nintendo Game Boy Pocket",
@@ -2559,7 +2560,7 @@
       "text": "Nintendo Game Boy Color",
       "emoji": "🕹️",
       "icon": "assets/nintendo/game-boy-color.png",
-      "comment": "USA Gray"
+      "comment": "USA, Gray"
     },
     "box-portable": {
       "title": "Box — Portable Consoles",
@@ -2571,7 +2572,14 @@
           "title": "Сontents",
           "items": [
             "console-game-boy-pocket",
-            "console-game-boy-color"
+            "console-game-boy-color",
+            "console-game-boy-advance-zelda",
+            "console-game-boy-advance-sp-fc",
+            "console-game-boy-advance-sp-turquoise",
+            "console-game-boy-advance-sp-asuka",
+            "console-game-boy-advance-sp-rei",
+            "console-wonderswan-color",
+            "console-pocket-color"
           ]
         }
       ],
@@ -2579,6 +2587,332 @@
       "shelf": 21,
       "emoji": "📦",
       "icon": "assets/etc/box.png"
+    },
+    "gba": {
+      "title": "Nintendo Game Boy Advance",
+      "desc": "32-bit, 6-gen, USA, 2001",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Hardware",
+          "items": [
+            "console-game-boy-advance-zelda",
+            "console-game-boy-advance-sp-fc",
+            "console-game-boy-advance-sp-turquoise",
+            "console-game-boy-advance-sp-asuka",
+            "console-game-boy-advance-sp-rei"
+          ]
+        },
+        {
+          "title": "Accessories",
+          "items": [
+            "ez-flash-omega-definitive-edition"
+          ]
+        }
+      ],
+      "type": "etc",
+      "emoji": "🕹️",
+      "icon": "assets/nintendo/game-boy-advance.png"
+    },
+    "console-game-boy-advance-sp-fc": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "ips-display-mod",
+          "tone": "good"
+        },
+        {
+          "text": "battary-li-ion-mod",
+          "tone": "good"
+        },
+        {
+          "text": "custom-case-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Nintendo Game Boy Advance SP",
+      "emoji": "🕹️",
+      "icon": "assets/nintendo/game-boy-advance-sp.png",
+      "comment": "PAL, AGS-101, Famicom"
+    },
+    "console-game-boy-advance-zelda": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "ips-display-mod",
+          "tone": "good"
+        },
+        {
+          "text": "custom-case-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Nintendo Game Boy Advance",
+      "emoji": "🕹️",
+      "icon": "assets/nintendo/game-boy-advance.png",
+      "comment": "PAL, AGB-001, Legend of Zelda"
+    },
+    "ez-flash-omega-definitive-edition": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "all-in-one",
+          "tone": "good"
+        },
+        {
+          "text": "save-states",
+          "tone": "good"
+        },
+        {
+          "text": "led-light",
+          "tone": "good"
+        }
+      ],
+      "links": [
+        {
+          "text": "Сайт EZ-Flash Omega Definitive Edition",
+          "url": "https://www.ezflashomega.com/news/8/EZ-Flash-Omega-vs-EZ-Flash-Omega-Definitive-Edition.html",
+          "comment": "Информация о флеш-картридже"
+        },
+        {
+          "text": "Файлы EZ-Flash Omega Definitive Edition",
+          "url": "https://www.ezflashomega.com/pages/EZ-Flash-Omega-Definitive-Edition-B-Downloads.html",
+          "comment": "Все файлы для EZ-Flash Omega Definitive Edition"
+        },
+        {
+          "text": "Инструкция  EZ-Flash Omega",
+          "url": "https://www.ezflashomega.com/pages/EZ-FLASH-Omega-User-Manual.html",
+          "comment": "Инструкция по флеш-картриджу"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Consoles Support",
+          "items": [
+            "console-game-boy-advance-zelda",
+            "console-game-boy-advance-sp-fc",
+            "console-game-boy-advance-sp-turquoise",
+            "console-game-boy-advance-sp-asuka",
+            "console-game-boy-advance-sp-rei",
+            "game-boy-player"
+          ]
+        }
+      ],
+      "type": "cartridge",
+      "text": "EZ-Flash Omega Definitive Edition",
+      "icon": "assets/sega/gba-cartridge.png",
+      "comment": "Флеш-картридж в форм-факторе GBA x2",
+      "emoji": "📦"
+    },
+    "console-game-boy-advance-sp-sfc": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "ips-display-mod",
+          "tone": "good"
+        },
+        {
+          "text": "battary-li-ion-mod",
+          "tone": "good"
+        },
+        {
+          "text": "custom-case-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Nintendo Game Boy Advance SP",
+      "emoji": "🕹️",
+      "icon": "assets/nintendo/game-boy-advance-sp.png",
+      "comment": "PAL, AGS-001, Super Famicom"
+    },
+    "console-game-boy-advance-sp-asuka": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "ips-display-mod",
+          "tone": "good"
+        },
+        {
+          "text": "battary-li-ion-mod",
+          "tone": "good"
+        },
+        {
+          "text": "custom-case-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Nintendo Game Boy Advance SP",
+      "emoji": "🕹️",
+      "icon": "assets/nintendo/game-boy-advance-sp.png",
+      "comment": "PAL, AGS-001, Evangelion Asuka"
+    },
+    "console-game-boy-advance-sp-rei": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "ips-display-mod",
+          "tone": "good"
+        },
+        {
+          "text": "battary-li-ion-mod",
+          "tone": "good"
+        },
+        {
+          "text": "custom-case-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Nintendo Game Boy Advance SP",
+      "emoji": "🕹️",
+      "icon": "assets/nintendo/game-boy-advance-sp.png",
+      "comment": "PAL, AGS-001, Evangelion Rei"
+    },
+    "console-game-boy-advance-sp-turquoise": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "ips-display-mod",
+          "tone": "good"
+        },
+        {
+          "text": "battary-li-ion-mod",
+          "tone": "good"
+        },
+        {
+          "text": "custom-case-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Nintendo Game Boy Advance SP",
+      "emoji": "🕹️",
+      "icon": "assets/nintendo/game-boy-advance-sp.png",
+      "comment": "PAL, AGS-001, Shiny Turquoise"
+    },
+    "wsc": {
+      "title": "Bandai WonderSwan Color",
+      "desc": "16-bit, 6-gen, Japan, 2000",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Hardware",
+          "items": [
+            "console-wonderswan-color"
+          ]
+        }
+      ],
+      "type": "etc",
+      "emoji": "🕹️",
+      "icon": "assets/bandai/wonderswan-color.png"
+    },
+    "ngpc": {
+      "title": "Neo Geo Pocket Color",
+      "desc": "16-bit, 6-gen, Japan, 1999",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Hardware",
+          "items": [
+            "console-pocket-color"
+          ]
+        }
+      ],
+      "type": "etc",
+      "emoji": "🕹️",
+      "icon": "assets/neogeo/pocket-color.png"
+    },
+    "console-pocket-color": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "ips-display-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Neo Geo Pocket Color",
+      "emoji": "🕹️",
+      "icon": "assets/neogeo/pocket-color.png",
+      "comment": "USA, Silver"
+    },
+    "console-wonderswan-color": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "good"
+        },
+        {
+          "text": "ips-display-mod",
+          "tone": "good"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "text": "Bandai WonderSwan Color",
+      "emoji": "🕹️",
+      "icon": "assets/bandai/wonderswan-color.png",
+      "comment": "NTSC-J, Crystal Blue"
     }
   },
   "sections": [
@@ -2611,7 +2945,10 @@
       "title": "Портативные",
       "items": [
         "gbp",
-        "gbc"
+        "gbc",
+        "gba",
+        "wsc",
+        "ngpc"
       ]
     },
     {
