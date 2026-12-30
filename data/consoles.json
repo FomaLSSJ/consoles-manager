@@ -609,7 +609,8 @@
         {
           "title": "Hardware",
           "items": [
-            "console-playstation-2"
+            "console-playstation-2",
+            "console-playstation-2-slim"
           ]
         },
         {
@@ -2267,7 +2268,7 @@
     },
     "box-pce": {
       "title": "Box — PC-Engine",
-      "desc": "14-я секция в стелаже",
+      "desc": "10-я секция в стелаже",
       "tags": [],
       "links": [],
       "sections": [
@@ -2282,7 +2283,7 @@
         }
       ],
       "type": "box",
-      "shelf": 14,
+      "shelf": 10,
       "emoji": "📦",
       "icon": "assets/etc/box.png"
     },
@@ -2913,6 +2914,98 @@
       "emoji": "🕹️",
       "icon": "assets/bandai/wonderswan-color.png",
       "comment": "NTSC-J, Crystal Blue"
+    },
+    "console-playstation-2-slim": {
+      "title": "",
+      "desc": "",
+      "tags": [
+        {
+          "text": "original",
+          "tone": "neutral"
+        },
+        {
+          "text": "limited",
+          "tone": "neutral"
+        }
+      ],
+      "links": [],
+      "sections": [],
+      "type": "console",
+      "cover": true,
+      "text": "Sony PlayStation 2 Slim",
+      "icon": "assets/sony/playstation2.png",
+      "comment": "PAL SCPH-70008, Pink Limited"
+    },
+    "box-ps2-slim": {
+      "title": "Box — PlayStation 2 Slim",
+      "desc": "17-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Сontents",
+          "items": [
+            "console-playstation-2-slim"
+          ]
+        }
+      ],
+      "type": "box",
+      "shelf": 17,
+      "emoji": "📦",
+      "icon": "assets/etc/box.png"
+    },
+    "box-wiiu": {
+      "title": "Box — WiiU",
+      "desc": "13-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Сontents",
+          "items": [
+            "console-wiiu"
+          ]
+        }
+      ],
+      "type": "box",
+      "shelf": 13,
+      "text": "",
+      "emoji": "📦",
+      "icon": "assets/etc/box.png"
+    },
+    "box-pce-duo-unit": {
+      "title": "Box — PC-Engine Duo & Inteface Unit",
+      "desc": "14-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [
+        {
+          "title": "Сontents",
+          "items": [
+            "console-pc-engine-duo",
+            "pce-interface-unit",
+            "pce-cd-rom-unit"
+          ]
+        }
+      ],
+      "type": "box",
+      "shelf": 14,
+      "text": "",
+      "emoji": "📦",
+      "icon": "assets/etc/box.png"
+    },
+    "box-scalers": {
+      "title": "Box — Scalers",
+      "desc": "9-я секция в стелаже",
+      "tags": [],
+      "links": [],
+      "sections": [],
+      "type": "box",
+      "shelf": 9,
+      "text": "",
+      "emoji": "📦",
+      "icon": "assets/etc/box.png",
+      "cover": true
     }
   },
   "sections": [
@@ -2954,11 +3047,15 @@
     {
       "title": "Боксы",
       "items": [
+        "box-scalers",
+        "box-pce",
         "box-gen",
         "box-sfc",
-        "box-pce",
+        "box-wiiu",
+        "box-pce-duo-unit",
         "box-sms",
         "box-fc",
+        "box-ps2-slim",
         "box-sat",
         "box-ps1",
         "box-n64",
